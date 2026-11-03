@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `@recurring-alignment/pipelinehalt` 0.3.0: paper-claim vs Lean drift checker that halts with clarification questions (CLI, agent JSON protocol, CI mode, worked DHL[3,2] example, paper).
+
 ## 0.2.2 (2026-11-01)
 
 ### Changed

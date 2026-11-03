@@ -11,7 +11,8 @@
     "packages/judges",
     "packages/middleware",
     "packages/replay",
-    "packages/cli"
+    "packages/cli",
+    "packages/pipelinehalt"
   ],
   "engines": {
     "node": ">=20"

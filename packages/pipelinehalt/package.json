@@ -1,0 +1,50 @@
+{
+  "name": "@recurring-alignment/pipelinehalt",
+  "version": "0.3.0",
+  "description": "PipelineHalt: compare paper claims (anchor) against Lean statements (live artifact); halt and ask on mismatch.",
+  "license": "MIT",
+  "author": "Benjamin Stanley Frohman <frohmanbenjamin@gmail.com>",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "bin": {
+    "pipelinehalt": "./dist/src/bin.js"
+  },
+  "files": [
+    "dist/src",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@recurring-alignment/core": "0.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BenFrohman/RecurringAlignment.git",
+    "directory": "packages/pipelinehalt"
+  },
+  "keywords": [
+    "lean",
+    "lean4",
+    "formalization",
+    "alignment",
+    "drift-detection",
+    "theorem-proving"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepack": "tsc -b"
+  }
+}

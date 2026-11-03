@@ -152,13 +152,14 @@ Each check gives a number from 0 to 1. The numbers are multiplied by weights and
 
 ## Packages
 
-| Package                                                  |                                                          |
-| -------------------------------------------------------- | -------------------------------------------------------- |
-| [`@recurring-alignment/core`](packages/core)             | Engine, zero dependencies                                |
-| [`@recurring-alignment/judges`](packages/judges)         | Optional LLM judges (OpenAI-/Anthropic-compatible, mock) |
-| [`@recurring-alignment/middleware`](packages/middleware) | `withAlignment()` wrapper                                |
-| [`@recurring-alignment/replay`](packages/replay)         | Drift Replay                                             |
-| [`recurring-alignment`](packages/cli)                    | CLI                                                      |
+| Package                                                      |                                                          |
+| ------------------------------------------------------------ | -------------------------------------------------------- |
+| [`@recurring-alignment/core`](packages/core)                 | Engine, zero dependencies                                |
+| [`@recurring-alignment/judges`](packages/judges)             | Optional LLM judges (OpenAI-/Anthropic-compatible, mock) |
+| [`@recurring-alignment/middleware`](packages/middleware)     | `withAlignment()` wrapper                                |
+| [`@recurring-alignment/replay`](packages/replay)             | Drift Replay                                             |
+| [`recurring-alignment`](packages/cli)                        | CLI                                                      |
+| [`@recurring-alignment/pipelinehalt`](packages/pipelinehalt) | Paper-claim vs Lean drift checker that halts and asks    |
 
 More: [architecture](docs/architecture.md) · [contributing](CONTRIBUTING.md) · [changelog](CHANGELOG.md)
 
